@@ -1,4 +1,4 @@
-# CS6024_Project
+# SOME THINGS TO KEEP IN MIND
 
 - The copy of the flow lenia model file is the base flow lenia model from the paper
 - iterations folder contains various attempts at implementing the algorithms 
